@@ -16,7 +16,7 @@
    * Disaggregation by location will be in line with the [SDG Geospatial Roadmap](https://unstats.un.org/UNSDWebsite/statcom/session_54/documents/BG-3a-Examples-of-the-implementation-of%20the-Geospatial-SDG-Roadmap-E.pdf)
    * Subnational locations are the product of [small area estimates](https://www.adb.org/sites/default/files/publication/609476/small-area-estimation-guide-nsos.pdf)
 * This data cube has two uses:
-   * When doing research with questionnaire measurements in OMOP we need to pull from the cube temporally and geospatially the best that we can in line with person-level questionnaire data and use the indicators as SDoMH covariates.
+   * When doing research with questionnaire measurements in OMOP we need to pull from the cube temporally and geospatially the best that we can in line with person-level questionnaire data and use the indicators as SDoMH covariates in predictive and causal analyses
    * We also need to push into the cube indicators that the research creates using the CDM and one or more data analysis workbenches that run on top of it. The thought here is that these indicators will come from multiple OMOP CDM instances distributed geospatially as in federated research
 # We need to create a reference application 
 * It uses/pulls location and time specific indicators from the data cube using its API and associates them with study subjects by way of their location over time for use in analysis 
