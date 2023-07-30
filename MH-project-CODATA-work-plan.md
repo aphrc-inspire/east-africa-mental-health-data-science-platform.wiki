@@ -6,8 +6,9 @@
    * Think of the LOINC parts as an implementation pattern we will follow in the actual representation of questions in a questionnaire
 
      <img width="562" alt="image" src="https://github.com/aphrc-inspire/east-africa-mental-health-data-science-platform/assets/137520893/991716f8-fca4-4c8a-9424-8ea13849a296">
+    * Note that the LOINC parts are not unlike parts found in the [I-ADOPT](https://i-adopt.github.io) and the [Observations & Measurements](https://en.wikipedia.org/wiki/Observations_and_Measurements) frameworks
 
-* The actual representation is some [schema.org](http://schema.org/) JSON-LD that conforms to the [CDIF discoverability recommendation](https://github.com/Cross-Domain-Interoperability-Framework/Discovery/blob/main/discoverability.md#discoverability)
+* The actual catalog representation is a structured set of [schema.org](http://schema.org/) JSON-LD resources that conforms to the [CDIF discoverability recommendation](https://github.com/Cross-Domain-Interoperability-Framework/Discovery/blob/main/discoverability.md#discoverability)
 * The catalog has two uses:
    * It will be used to create a new OHDSI standard vocabulary for standard mental health questionnaires developed and used in the African context
    * It will be used with questionnaire data collected by research organizations to create OMOP CDM MEASUREMENTs and OBSERVATIONs. They take concepts for both the question and the answer.
