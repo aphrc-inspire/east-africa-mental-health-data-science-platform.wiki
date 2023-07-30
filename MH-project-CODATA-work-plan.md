@@ -12,7 +12,7 @@
    * It will be used to create a new OHDSI standard vocabulary for standard mental health questionnaires developed and used in the African context
    * It will be used with questionnaire data collected by research organizations to create OMOP CDM MEASUREMENTs and OBSERVATIONs. They take concepts for both the question and the answer.
 # We need to deliver a data cube of selected SDG 3 and other indicators pertaining to mental health 
-* Think of SDG indictors like suicide, alcohol abuse and malnutrition for countries in Africa disaggregated by location, time, gender, urban/rural and so forth.
+* Think of SDG indicators like suicide, alcohol abuse and malnutrition for countries in Africa disaggregated by location, time, gender, urban/rural and so forth.
    * Disaggregation by location will be in line with the [SDG Geospatial Roadmap](https://unstats.un.org/UNSDWebsite/statcom/session_54/documents/BG-3a-Examples-of-the-implementation-of%20the-Geospatial-SDG-Roadmap-E.pdf)
    * Subnational locations are the product of [small area estimates](https://www.adb.org/sites/default/files/publication/609476/small-area-estimation-guide-nsos.pdf)
 * This data cube has two uses:
