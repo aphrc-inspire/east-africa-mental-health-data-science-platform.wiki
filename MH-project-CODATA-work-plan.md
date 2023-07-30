@@ -1,6 +1,6 @@
 # We need to deliver a searchable catalog of questionnaires
 * The questionnaires correspond to [panels](https://loinc.org/panels/) in LOINC and the questions correspond to [LOINC measurements/observations](https://loinc.org/get-started/loinc-term-basics/)
-* Each LOINC measurement (test ordered/reported, survey question, clinical document) is given a LOINC code that uniquely distinguishes it across six dimensions that LOINC calls "parts"
+* Each LOINC measurement (test ordered/reported, survey question, clinical document) is given a LOINC code that uniquely distinguishes it across six dimensions that LOINC calls "parts":
    * They are the analyte or, again, the entity being analysed; the characteristic or attribute of the analyte; the interval of time over which an observation was made; the specimen or thing upon which the observation was made; the scale or unit of measurement; and, optionally, a method or, again, a high-level classification of how the observation was made. 
    * In questionnaire panels, a measurement has an additional LOINC part called an answer list
    * Think of the LOINC parts as an implementation pattern we will follow in the actual representation of questions in a questionnaire
