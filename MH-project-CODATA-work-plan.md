@@ -16,12 +16,12 @@
 * Think of SDG indicators like suicide, alcohol abuse and malnutrition for countries in Africa disaggregated by location, time, gender, urban/rural and so forth.
    * Disaggregation by location will be in line with the [SDG Geospatial Roadmap](https://unstats.un.org/UNSDWebsite/statcom/session_54/documents/BG-3a-Examples-of-the-implementation-of%20the-Geospatial-SDG-Roadmap-E.pdf)
    * Subnational locations are the product of [small area estimates](https://www.adb.org/sites/default/files/publication/609476/small-area-estimation-guide-nsos.pdf)
-   * This would be the same data cube APHRC INSPIRE is using in another funded project that hosts location-specific climate indicators like temperature over time. There may be value in linking these indicators with questionnaire data in analysis
+   * This would be the same data cube APHRC INSPIRE is using in another funded project that hosts location-specific climate indicators like temperature over time. There may be value in linking these indicators with questionnaire data in downstream analyses:
 
      <img width="500" alt="image" src="https://github.com/aphrc-inspire/east-africa-mental-health-data-science-platform/assets/137520893/d7805fca-fd02-4cfa-a3fe-c1ac9678891c">
 
 * This data cube has two uses:
-   * We can use the SDG and climate indicators to produce person-level EXPOSUREs in OMOP as appropriate based on each PERSON'S LOCATION_HISTORY. These can, in turn, be used as covariates in predictive and causal analyses
+   * We can use the SDG and climate indicators to produce person-level EXPOSUREs in OMOP as appropriate based on each PERSON'S LOCATION_HISTORY. These exposures can, in turn, be used as covariates in predictive and causal analyses
    * We also need to push into the cube indicators that the research creates using the CDM and one or more data analysis workbenches that run on top of it. The thought here is that these indicators will come from multiple OMOP CDM instances distributed geospatially as in federated research
 # We need to create a reference application 
 * The reference application will link place-based, time-specific social determinants of mental health (SDoMH) and climate indicators with PERSONs in one or more OMOP CDM instances in a research network and produce, as a result, appropriate person-level EXPOSUREs for use in downstream analyses
