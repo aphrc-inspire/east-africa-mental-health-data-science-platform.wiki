@@ -9,6 +9,16 @@
     * Note that the LOINC parts are not unlike parts found in the [I-ADOPT](https://i-adopt.github.io) and the [Observations & Measurements](https://en.wikipedia.org/wiki/Observations_and_Measurements) frameworks
 
 * The actual catalog representation is a structured set of [schema.org](http://schema.org/) JSON-LD resources that conforms to the [CDIF discoverability recommendation](https://github.com/Cross-Domain-Interoperability-Framework/Discovery/blob/main/discoverability.md#discoverability)
+* The representation has layers: 
+   * The topmost layer is a structured collection of questionnaires. This is the protocol layer. It describes the orchestration of questionnaires and/or tests and/or clinical documents collected from one visit to the next in a longitudinal study
+   * The protocol layer refers to individual panels. Panels may be individual questionnaires, batteries of tests and/or clinical documents with various sections
+   * The panel layer refers to questions in a questionnaire, a lab or standardised test in a battery of tests or a section of a clinical document. This is the measurement layer
+   
+* The catalog is populated using forms:
+   * The forms capture metadata first at the protocol level, next at the questionnaire/panel level and, finally, at the question/measurement level in line with the schema.org JSON-LD catalog representation
+   * The forms for each catalog entry will undergo a quality review
+   * Completion of the forms is iterative
+   * The larger purpose of the quality review is capacity strengthening 
 * The catalog has two uses:
    * It will be used to create a new OHDSI standard vocabulary for standard mental health questionnaires developed and used in the African context
    * It will be used with questionnaire data collected by research organizations to create OMOP CDM MEASUREMENTs and OBSERVATIONs. They take concepts for both the question and the answer.
