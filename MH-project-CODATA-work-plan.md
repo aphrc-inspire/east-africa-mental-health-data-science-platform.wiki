@@ -10,7 +10,7 @@
 
 * The actual catalog representation is a structured set of [schema.org](http://schema.org/) JSON-LD resources that conforms to the [CDIF discoverability recommendation](https://github.com/Cross-Domain-Interoperability-Framework/Discovery/blob/main/discoverability.md#discoverability)
 * The representation has layers: 
-   * The topmost layer is a structured collection of questionnaires. This is the protocol layer. It describes the orchestration of questionnaires and/or tests and/or clinical documents collected from one visit to the next in a longitudinal study
+   * The topmost layer is a structured collection of questionnaires. This is the protocol layer. It describes the orchestration of questionnaires and/or tests and/or [clinical documents](https://en.wikipedia.org/wiki/Continuity_of_Care_Document) collected from one visit to the next in a longitudinal study
    * The protocol layer refers to individual panels. Panels may be individual questionnaires, batteries of tests and/or clinical documents with various sections
    * The panel layer refers to questions in a questionnaire, a lab or standardised test in a battery of tests or a section of a clinical document. This is the measurement layer
    
